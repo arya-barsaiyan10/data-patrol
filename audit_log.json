@@ -1,0 +1,2 @@
+{"timestamp": "2026-07-05T14:10:40.592043", "session_id": "53062c81-1592-425c-ba4c-acbff9f7b711", "input_length": 110, "prompt_injection_detected": false, "directory_traversal_detected": false, "pii_redacted": false, "severity": "INFO"}
+{"timestamp": "2026-07-05T14:23:04.762446", "session_id": "563fd143-2215-4c22-8c4a-4748037c2c51", "input_length": 110, "prompt_injection_detected": false, "directory_traversal_detected": false, "pii_redacted": false, "severity": "INFO"}
